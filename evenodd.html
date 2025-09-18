@@ -1,0 +1,23 @@
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>even_odd</title>
+    <script>
+        function isEvenOdd(){
+            var c = Number(prompt("enter the number:"));
+        if((c % 2) == '0'){
+            window.alert("the value "+c+" is even<br>");
+        }else {
+            document.write("the value "+c+" is odd<br>");
+        }
+    }
+        
+    </script>
+</head>
+<body>
+    <p id="demo">is the number even or odd</p>
+    <button type="button" onclick="isEvenOdd()" id="demo">click me</button>
+</body>
+</html>
